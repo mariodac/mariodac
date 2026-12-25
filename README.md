@@ -11,9 +11,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Python   1 hr 20 mins          ████████████████████████░   96.43 %
-Bash     2 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 %
-CSV      0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
